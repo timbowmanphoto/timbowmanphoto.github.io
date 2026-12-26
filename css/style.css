@@ -44,6 +44,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-o
 
 main { padding: 60px 0; }
 
+/* Front page */
+.portrait { width: min(100%, 520px); }
+
 /* All photos */
 .photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(10px, 1.6vw, 24px); }
 .photos a { display: block; }
@@ -71,5 +74,6 @@ main { padding: 60px 0; }
   .foot { order: 1; display: flex; justify-content: space-between; padding-bottom: 24px; }
   main { padding: 20px 0 32px; }
   .viewer { width: 100%; }
+  .portrait { width: 100%; }
   .bar button { padding: 10px 0; }
 }
